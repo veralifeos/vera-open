@@ -1,14 +1,14 @@
 {
   "https://feeds.arstechnica.com/arstechnica/technology-lab": {
-    "etag": "\"5ab01e9065f5e1eee5b8f781c5eb0841\"",
-    "last_modified": "Sat, 05 Dec 2026 20:56:18 GMT"
+    "etag": "\"bba6df64e07da99cc01d26c1875d43a3\"",
+    "last_modified": "Tue, 08 Dec 2026 02:25:21 GMT"
   },
   "https://techcrunch.com/feed/": {
-    "etag": "W/\"1bc17b6a4ee3d0acdbd6c8d23c9a4717\"",
-    "last_modified": "Sat, 05 Dec 2026 20:35:54 GMT"
+    "etag": "W/\"91aeb1fde696cc27f4497c84b1aa26cc\"",
+    "last_modified": "Tue, 08 Dec 2026 01:59:04 GMT"
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
-    "etag": "W/\"e5643042044f15ada689a8d0c8e24d73\"",
-    "last_modified": "Sat, 05 Dec 2026 20:34:41 GMT"
+    "etag": "W/\"e42f624764e8da0cd0105ea3cb2b9ae3\"",
+    "last_modified": "Tue, 08 Dec 2026 02:15:12 GMT"
   }
 }
